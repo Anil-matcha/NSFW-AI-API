@@ -6,6 +6,7 @@ Check text, an image, or both for NSFW content and get a `pass` or `block` verdi
 
 ## Related Projects
 
+- [NSFW AI API on Hugging Face](https://huggingface.co/Muapi/NSFW-AI-API) — model card, pricing and OpenAPI file
 - [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)
 - [awesome-ai-image-models](https://github.com/Anil-matcha/awesome-ai-image-models)
 - [muapi-cli](https://github.com/SamurAIGPT/muapi-cli)
